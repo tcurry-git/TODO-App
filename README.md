@@ -4,7 +4,7 @@ Timeline: **SEPT 2026 - NOW (ONGOING)**
 
 Stack: **HTML, CSS, JS, React, Vite**
 
-**Live Site Here:** https://tcurry-git.github.io/to-do-list/
+**Live Site Here:** https://tcurry-git.github.io/to-do-list/ (NOT THE FINAL PRODUCT)
 
 WHAT IT DOES:
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -38,7 +38,7 @@ PLANS FOR FUTURE FEATURES / UPDATES (CURRENTLY WORKING ON AN UPDATE):
 
 • **Ability to restore deleted tasks**: All deleted tasks will be sent to a 'recycle bin' type idea where they will live for 7 days before being permanently deleted. This is so users who accidentally delete tasks don't have to re-type the task they can just go the menu, and click 'restore' and it will replaced in the main task list.
 
-WHAT IM GOING TO LEARN NEXT (WHEN PROJECT IS FULLY FINISHED):
+WHAT IM GOING TO LEARN NEXT - CURRENTLY LEARNING TYPESCRIPT + TAILWIND:
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
 • **Service workers + push notifications API** - Learn more in-depth about how service workers work and how to send push notifications to make the site more usable. Glossed over service workers when I was implementing the browser notification that acted as reminders feature.
 
