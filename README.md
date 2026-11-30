@@ -4,7 +4,7 @@ Timeline: **SEPT 2026 - NOW (ONGOING)**
 
 Stack: **HTML, CSS, JS, React, Vite**
 
-**Live Site Here:** https://tcurry-git.github.io/to-do-list/ (NOT THE FINAL PRODUCT)
+**Live Site Here:** https://tcurry-git.github.io/TODO-App/ (NOT THE FINAL PRODUCT)
 
 WHAT IT DOES:
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
